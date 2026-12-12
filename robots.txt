@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /ar/contact/thanks/
+Disallow: /en/contact/thanks/
+
+# AI crawlers: allowed (same rules as above)
+User-agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /ar/contact/thanks/
+Disallow: /en/contact/thanks/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /ar/contact/thanks/
+Disallow: /en/contact/thanks/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /ar/contact/thanks/
+Disallow: /en/contact/thanks/
+
+Sitemap: https://7secteam.com/sitemap.xml
