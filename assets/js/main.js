@@ -195,7 +195,11 @@
       const ok = [...form.querySelectorAll('input:not([type=checkbox]),select,textarea')].map(check).every(Boolean) && form.elements.consent.checked;
       const err = form.querySelector('.form__err'), okp = form.querySelector('.form__ok');
       err.hidden = true; okp.hidden = true;
-      if (!ok) { form.querySelector('.bad input,.bad select,.bad textarea')?.focus(); return; }
+      if (!ok) {
+        const bad = form.querySelector('.bad input,.bad select,.bad textarea');
+        if (bad) bad.focus(); else form.elements.consent.reportValidity();  // الموافقة كانت بتفشل من غير رسالة
+        return;
+      }
       /* من غير بريد مفيش إرسال فعلي، فما نقولش «وصلنا طلبك» */
       if (!MAIL) { err.hidden = false; return; }
       location.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent(T.subject) + '&body=' + encodeURIComponent(body());
