@@ -34,7 +34,7 @@
 </main>
 <script>
 (function(){
-  var s=7,n=document.getElementById('n'),n2=document.getElementById('n2'),arc=document.querySelector('.e404__arc'),t0=Date.now(),home="/en/",go=true;
+  var s=7,n=document.getElementById('n'),n2=document.getElementById('n2'),arc=document.querySelector('.e404__arc'),t0=Date.now(),home="/7sec-team/en/",go=true;
   function tick(){ if(!go)return; var left=Math.max(0,7-(Date.now()-t0)/1000);
     var c=Math.ceil(left); n.textContent=c; n2.textContent=c; if(arc) arc.style.strokeDashoffset=String(7-left);
     if(left<=0){ location.href=home; return; } requestAnimationFrame(tick); }
