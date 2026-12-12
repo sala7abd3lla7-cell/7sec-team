@@ -183,3 +183,5 @@
   .hero__body{margin-block-start:var(--s-3)}
   .hero__body p+p{display:none}
 }
+
+@media (max-width:400px){.header__in{gap:var(--s-1)}.brand__logo{inline-size:6.5rem}.brand__sub{letter-spacing:.16em;font-size:.5rem}.tools{gap:2px}.chip,.menu-btn{min-inline-size:42px;padding-inline:var(--s-1)}}
