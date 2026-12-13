@@ -169,3 +169,23 @@ body.is-locked{position:fixed;inline-size:100%;overflow:hidden}
   .wk__grid--teaser{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s-3)}
   .wk__grid--teaser .wcard,.wk__grid--teaser .wcard[data-k]{grid-column:auto;margin:0}
 }
+
+/* ===== الفريق (بسيط): صورة 4:5 بزوايا ناعمة + المسمى الوظيفي بس =====
+   كلاسات ex__ اللي فوق بقت مش مستخدمة (experts_section_detailed في worksec.py) */
+.tm{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-4) var(--s-2)}
+.tm__i{min-inline-size:0}
+.tm__fig{margin:0}
+.tm__ph{position:relative;display:block;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:var(--c-surface);box-shadow:0 0 0 1px var(--c-line)}
+.tm__ph img{display:block;inline-size:100%;block-size:100%;object-fit:cover;transition:transform var(--dur) var(--ease-out)}
+.tm__demo{position:absolute;inset-block-end:8px;inset-inline-start:8px;font-size:.6875rem;font-weight:700;line-height:1.5;padding:2px 9px;border-radius:999px;color:var(--ink);background:var(--mist);box-shadow:0 0 0 1px rgba(12,11,38,.25)}
+.tm__role{margin-block-start:var(--s-2);font-family:var(--f-display);font-weight:700;font-size:clamp(.9375rem,.875rem + .3vw,1.0625rem);line-height:1.45;color:var(--c-text);transition:color var(--dur-fast) var(--ease-out)}
+.tm__role::before{content:"";display:block;inline-size:20px;block-size:2px;margin-block-end:8px;background:var(--c-accent);transition:inline-size var(--dur-fast) var(--ease-out)}
+@media (hover:hover){
+  .tm__i:hover .tm__ph img{transform:scale(1.045)}
+  .tm__i:hover .tm__role{color:var(--c-accent)}
+  .tm__i:hover .tm__role::before{inline-size:40px}
+}
+@media (min-width:48em){.tm{grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s-5) var(--s-3)}}
+@media (min-width:64em){.tm--row{grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--s-3) var(--s-2)}}
+@media (prefers-reduced-motion:reduce){.tm__ph img,.tm__role,.tm__role::before{transition:none}}
+@media (min-width:64em){.tm:not(.tm--row){max-inline-size:60rem;gap:var(--s-5) var(--s-4)}}
