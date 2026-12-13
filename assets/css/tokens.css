@@ -69,7 +69,7 @@
   color-scheme:light;
   --c-bg:#F6F7FC; --c-surface:#E9EBF7; --c-surface-2:#DDE0F3;
   --c-line:#D5D8EC; --c-line-strong:#B9BEDD;
-  --c-text:#0C0B26; --c-text-2:#4A4E7A; --c-muted:#6A6E96;
+  --c-text:#0C0B26; --c-text-2:#4A4E7A; --c-muted:#5E628A; /* كان #6A6E96 = 4.13:1 على surface الفاتح؛ دلوقتي 4.93 */
   --c-primary:#4338FF; --c-on-primary:#FFFFFF;
   --c-accent:#4338FF;
   --c-volt:#6E8C00; --c-on-volt:#FFFFFF;

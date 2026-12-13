@@ -91,7 +91,12 @@ body.is-locked{position:fixed;inline-size:100%;overflow:hidden}
 /* الخبراء */
 .exs{list-style:none;margin:0;padding:0;display:flex;gap:var(--s-2);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(var(--gutter)*-1);padding-inline:var(--gutter);padding-block:6px var(--s-2);overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scroll-padding-inline:var(--gutter)}
 .exs::-webkit-scrollbar{display:none}
-.ex{flex:none;inline-size:min(78vw,19rem);scroll-snap-align:start;opacity:0;transform:translateY(24px);transition:opacity var(--dur) var(--ease-out),transform var(--dur) var(--ease-out);transition-delay:calc(var(--i,0)*var(--stagger))}
+/* موبايل: الكارت بياخد عرض الشاشة ناقص الهوامش و2.75rem «لمحة» ثابتة من اللي بعده، والحواف بتختفي تدريجي جوه الهامش بس
+   فالكارت اللي بعده يبان إنه «اسحب لسه فيه» مش كارت مقصوص (صورة صلاح 422px) */
+@media (max-width:63.99em){
+  .exs{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 var(--gutter),#000 calc(100% - var(--gutter)),transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 var(--gutter),#000 calc(100% - var(--gutter)),transparent 100%)}
+}
+.ex{flex:none;inline-size:min(calc(100vw - var(--gutter)*2 - 2.75rem),21rem);scroll-snap-align:start;opacity:0;transform:translateY(24px);transition:opacity var(--dur) var(--ease-out),transform var(--dur) var(--ease-out);transition-delay:calc(var(--i,0)*var(--stagger))}
 .ex.is-in{opacity:1;transform:none}
 .ex__card{position:relative;display:grid;grid-template-rows:auto 1fr;min-block-size:25rem;background:var(--c-surface);box-shadow:inset 0 0 0 1px var(--c-line);overflow:hidden;clip-path:polygon(0 0,calc(100% - var(--r-cut)) 0,100% var(--r-cut),100% 100%,var(--r-cut) 100%,0 calc(100% - var(--r-cut)))}
 [dir=rtl] .ex__card{clip-path:polygon(var(--r-cut) 0,100% 0,100% calc(100% - var(--r-cut)),calc(100% - var(--r-cut)) 100%,0 100%,0 var(--r-cut))}
@@ -102,14 +107,22 @@ body.is-locked{position:fixed;inline-size:100%;overflow:hidden}
 .ex__does{font-size:var(--fs-small);color:var(--c-text-2);line-height:1.8}
 .ex__tap{all:unset;box-sizing:border-box;position:absolute;inset:0;z-index:3;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .ex__tap:focus-visible{outline:2px solid var(--c-text);outline-offset:-4px}
-.ex__hint{position:absolute;inset-block-start:10px;inset-inline-end:10px;z-index:2;inline-size:44px;block-size:44px;display:grid;place-items:center;background:var(--ink);box-shadow:inset 0 0 0 1px var(--c-accent);color:#fff;transition:transform var(--dur-fast) var(--ease-out)}
+.ex__hint{position:absolute;inset-block-start:10px;inset-inline-end:10px;z-index:2;inline-size:44px;block-size:44px;display:grid;place-items:center;background:var(--ink);box-shadow:inset 0 0 0 1.5px var(--indigo-glow);color:#fff;transition:transform var(--dur-fast) var(--ease-out)}
 [dir=rtl] .ex__hint{inset-inline-end:auto;inset-inline-start:10px}
 .ex__hint svg{inline-size:18px;block-size:18px}
 .ex__more{position:absolute;inset:0;z-index:2;display:grid;align-content:start;gap:var(--s-2);padding:var(--s-4) var(--s-3);background:var(--night);opacity:0;transform:translate3d(0,14px,0);visibility:hidden;transition:opacity var(--dur-fast) var(--ease-out),transform var(--dur-fast) var(--ease-out),visibility 0s var(--dur-fast)}
-.ex__more h3{font-family:var(--f-en);font-size:var(--fs-label);letter-spacing:.14em;text-transform:uppercase;color:var(--c-accent);margin-block-end:6px}
+/* الكارت الغامق ثابت في الثيمين، فبياخد ألوان الدارك دايمًا (كان في الفاتح بيورث نص غامق على خلفية غامقة) */
+.ex__more{--c-text:#F6F7FC;--c-text-2:#C9CBE6;--c-accent:#B4AEFF;--c-line:rgba(213,216,236,.32);color:var(--c-text);overflow-y:auto;scrollbar-width:thin}
+.ex__more h3{font-family:var(--f-en);font-size:var(--fs-label);letter-spacing:.14em;text-transform:uppercase;color:var(--volt);margin-block-end:6px;display:flex;align-items:center;gap:8px}
+.ex__more h3:lang(ar){font-family:var(--f-ar);font-size:.8125rem;letter-spacing:0;text-transform:none}
+.ex__eg{font-family:var(--f-ar);font-size:.6875rem;font-weight:700;letter-spacing:0;text-transform:none;padding:1px 8px;color:var(--ink);background:var(--mist)}
 .ex__skills{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
-.ex__skills li{font-size:.8125rem;padding:4px 10px;background:var(--ink);box-shadow:inset 0 0 0 1px var(--c-line)}
+.ex__skills li{font-size:.8125rem;padding:4px 10px;color:var(--c-text);background:var(--ink);box-shadow:inset 0 0 0 1px var(--c-line)}
+.ex__skills--tools li{font-family:var(--f-en);background:rgba(148,141,255,.16);box-shadow:inset 0 0 0 1px rgba(148,141,255,.55)}
 .ex__more p{font-size:var(--fs-small);color:var(--c-text-2);line-height:1.85}
+/* صورة الخبير + شارة «صورة توضيحية» */
+.ex__ph{position:relative;display:block}
+.ex__demo{position:absolute;inset-block-end:10px;inset-inline-start:10px;font-size:.6875rem;font-weight:700;line-height:1.5;padding:2px 8px;color:var(--ink);background:var(--mist);box-shadow:0 0 0 1px rgba(12,11,38,.25)}
 .ex.is-open .ex__tap{inset-block-end:auto;block-size:64px}
 .ex.is-open .ex__more,.ex:hover .ex__more{z-index:4}
 .ex.is-open .ex__more{opacity:1;transform:none;visibility:visible;transition-delay:0s}
