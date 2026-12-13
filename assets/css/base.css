@@ -75,6 +75,8 @@ p{text-wrap:pretty;max-inline-size:var(--measure)}
 .footer a:not(.btn){color:var(--c-text);opacity:.82;transition:opacity var(--dur-fast),color var(--dur-fast)}
 .footer a:not(.btn):hover{opacity:1;color:var(--c-accent)}
 .footer__tag{color:var(--c-text-2);max-inline-size:30ch;margin-block-start:var(--s-3)}
+.footer__slogan{color:var(--c-accent);font-weight:700;margin-block-start:var(--s-3)}
+.footer__slogan+.footer__tag{margin-block-start:var(--s-1)}
 .footer__bottom{display:flex;justify-content:space-between;gap:var(--s-3);flex-wrap:wrap;margin-block-start:var(--s-6);padding-block-start:var(--s-3);border-block-start:1px solid var(--c-line);font-size:var(--fs-small);color:var(--c-text-2)}
 .footer__zero{font-family:var(--f-en);font-weight:700;letter-spacing:.1em}
 

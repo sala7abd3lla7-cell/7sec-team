@@ -8,18 +8,19 @@
 .hero__grid{position:relative;display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--s-3);align-items:end}
 .hero__meta{grid-column:1/-1;display:flex;align-items:center;gap:var(--s-3);margin-block-end:var(--s-4)}
 .hero__meta .tick{inline-size:3.5rem;block-size:1px;background:var(--c-accent)}
-.hero h1{grid-column:1/10;grid-row:2;font-size:var(--fs-display);position:relative;z-index:2}
+.hero__tagline{grid-column:1/10;grid-row:2;color:var(--c-accent);font-weight:700;font-size:var(--fs-lead);line-height:1.4;margin-block-end:var(--s-2);position:relative;z-index:2}
+.hero h1{grid-column:1/10;grid-row:3;font-size:var(--fs-display);position:relative;z-index:2}
 .hero h1 em{font-style:normal;color:var(--c-accent)}
 .hero h1 .cut{position:relative;color:var(--c-text-2);white-space:nowrap}
 .hero h1 .cut::after{content:"";position:absolute;inset-inline:-.06em;inset-block-start:56%;block-size:.07em;background:var(--c-accent);transform:scaleX(0);transform-origin:var(--origin,right);transition:transform var(--dur-slow) var(--ease-snap) 1.4s}
 [dir=ltr] .hero h1 .cut{--origin:left}
 .is-ready .hero h1 .cut::after{transform:scaleX(1)}
-.hero__body{grid-column:1/7;grid-row:3;margin-block-start:var(--s-5);position:relative;z-index:2}
+.hero__body{grid-column:1/7;grid-row:4;margin-block-start:var(--s-5);position:relative;z-index:2}
 .hero__lead{font-size:var(--fs-lead);line-height:1.75;color:var(--c-text-2);max-inline-size:44ch}
 .hero__cta{display:flex;flex-wrap:wrap;gap:var(--s-2) var(--s-4);align-items:center;margin-block-start:var(--s-4)}
 
 /* ال7 الكبيرة: بتتعبّى ثانية ثانية لحد السابعة */
-.seven{grid-column:8/13;grid-row:1/4;align-self:center;justify-self:end;inline-size:100%;max-inline-size:34rem;position:relative;z-index:1;margin-block-end:var(--s-5)}
+.seven{grid-column:8/13;grid-row:1/5;align-self:center;justify-self:end;inline-size:100%;max-inline-size:34rem;position:relative;z-index:1;margin-block-end:var(--s-5)}
 [dir=ltr] .hero>.seven{align-self:flex-end;margin-inline-end:max(var(--gutter),calc((100% - var(--wrap))/2))}
 :lang(en) .hero h1{font-size:clamp(2.6rem,1rem + 4.6vw,5.4rem)}
 .seven svg{inline-size:100%;block-size:auto;overflow:visible}
