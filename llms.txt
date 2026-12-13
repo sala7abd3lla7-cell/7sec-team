@@ -1,7 +1,7 @@
 # 7-SEC TEAM
 
 > 7-SEC TEAM (DIGITAL SOLUTIONS) تجمّع خبراء في التسويق الرقمي، وتصميم المواقع وبرمجة التطبيقات، والأتمتة بالذكاء الاصطناعي. يتعامل العميل مع الخبير المنفّذ مباشرة، بلا طبقات إدارية. الموقع بالعربية (الأساس) والإنجليزية.
-> A collective of senior experts in digital marketing, web and app development, and AI automation. Clients work directly with the expert doing the work.
+> A collective of experts in digital marketing, web and app development, and AI automation. Clients work directly with the expert doing the work.
 
 ملاحظات: لا نذكر أسعارًا ولا أرقام نتائج على الموقع حاليًا. صفحة الأعمال غير مفهرسة لحين نشر أول دراسة حالة حقيقية.
 
@@ -12,6 +12,7 @@
 - [كل الخدمات](https://7secteam.com/ar/services/)
 
 ## عن الفريق
+- [أعمالنا](https://7secteam.com/ar/work/): ستة نماذج توضيحية (ليست مشاريع عملاء) تشرح طريقتنا في التسويق والتطوير والأتمتة.
 - [طريقة عملنا](https://7secteam.com/ar/how-we-work/): مقارنة منصفة بين الوكالة والفريلانسر والفريق، ومراحل العمل، ودور الذكاء الاصطناعي.
 - [من نحن](https://7secteam.com/ar/about/): من نحن، ومعايير العمل، وكيف نختار الخبراء.
 - [الأسئلة الشائعة](https://7secteam.com/ar/faq/): 16 سؤالًا بإجابات مباشرة.
@@ -19,17 +20,18 @@
 
 ## English
 
-> 7-SEC TEAM is a collective of senior experts in digital marketing, web and app development, and AI automation. You work directly with the expert doing the work, and a second expert reviews every deliverable. The site is Arabic (primary) and English.
+> 7-SEC TEAM is a collective of experts in digital marketing, web and app development, and AI automation. You work directly with the expert doing the work. The site is Arabic (primary) and English.
 
-Note: no prices or result figures are published yet. The Work page is noindex until the first real case study.
+Note: no prices or result figures are published yet. The Work page shows six labelled concept projects, not client work.
 
-- [Home](https://7secteam.com/en/): A collective of senior experts in digital marketing, web and app development, and AI automation. Work directly with the people doing the work. Book a call.
+- [Home](https://7secteam.com/en/): A collective of experts in digital marketing, web and app development, and AI automation. Work directly with the people doing the work. Book a call.
 - [All services](https://7secteam.com/en/services/): Three integrated services for GCC businesses: growth marketing, web and app development, and AI automation. See which fits you and book a discovery call.
-- [Digital Marketing](https://7secteam.com/en/services/digital-marketing/): Performance marketing, SEO and growth strategy led by senior experts who work on your account directly, with clear measurement. Request a proposal today.
-- [Web & App Development](https://7secteam.com/en/services/web-app-development/): Websites, e-commerce stores, mobile apps and custom software built fast by senior engineers and designers who stay on your project. Request a quote.
-- [AI Automation](https://7secteam.com/en/services/ai-automation/): AI automation, WhatsApp chatbots and AI agents that cut manual work and connect your systems. Built by senior experts. Book a discovery call today.
+- [Digital Marketing](https://7secteam.com/en/services/digital-marketing/): Performance marketing, SEO and growth strategy led by experts who work on your account directly, with clear measurement. Request a proposal today.
+- [Web & App Development](https://7secteam.com/en/services/web-app-development/): Websites, e-commerce stores, mobile apps and custom software built fast by engineers and designers who stay on your project. Request a quote.
+- [AI Automation](https://7secteam.com/en/services/ai-automation/): AI automation, WhatsApp chatbots and AI agents that cut manual work and connect your systems. Built by experts. Book a discovery call today.
+- [Our work](https://7secteam.com/en/work/): Six labelled concept projects (not client work) showing our approach to marketing, development and AI automation.
 - [How we work](https://7secteam.com/en/how-we-work/): Not a traditional agency, not a solo freelancer. See our process from diagnosis to launch and how AI speeds delivery without lowering quality.
-- [About](https://7secteam.com/en/about/): 7-SEC TEAM is a collective of experts in marketing, development and AI working as one team, with a second expert reviewing every piece of work.
+- [About](https://7secteam.com/en/about/): 7-SEC TEAM is a collective of experts in marketing, development and AI working as one team, with direct access to the expert doing the work.
 - [FAQ](https://7secteam.com/en/faq/): Direct answers on how we work, how we price, how we differ from agencies and freelancers, delivery times and how AI fits into our process. Book a call.
 - [Contact](https://7secteam.com/en/contact/): Book a discovery call with our experts or request a quote for your marketing, development or automation project. A specialist reads every request.
 
