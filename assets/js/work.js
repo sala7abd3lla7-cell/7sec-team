@@ -107,18 +107,5 @@
     });
   });
 
-  /* ===== الخبراء: لمس/كيبورد يفتح اللوحة، والهوفر يعمل بـCSS ===== */
-  const exs = $$('.ex');
-  exs.forEach(ex => {
-    const t = $('.ex__tap', ex);
-    t.addEventListener('click', () => {
-      const on = !ex.classList.contains('is-open');
-      exs.forEach(o => { o.classList.remove('is-open'); $('.ex__tap', o).setAttribute('aria-expanded', 'false'); });
-      ex.classList.toggle('is-open', on);
-      t.setAttribute('aria-expanded', String(on));
-    });
-  });
-  addEventListener('keydown', e => {
-    if (e.key === 'Escape') exs.forEach(o => { o.classList.remove('is-open'); $('.ex__tap', o).setAttribute('aria-expanded', 'false'); });
-  });
+  /* الخبراء بقوا جريد بسيط (صورة + مسمى) — مفيش لوحة بتتفتح */
 })();
