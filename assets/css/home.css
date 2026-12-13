@@ -36,7 +36,7 @@
 
 .clock{position:absolute;inset-inline-end:0;inset-block-end:-.2em;font-family:var(--f-en);font-weight:700;font-variant-numeric:tabular-nums;font-size:clamp(3rem,2rem + 5vw,7rem);line-height:1;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1px var(--c-line-strong);direction:ltr;pointer-events:none}
 .clock b{font-weight:700;color:var(--c-text);-webkit-text-stroke:0}
-.clock-cap{position:absolute;inset-inline-end:0;inset-block-start:calc(100% + .4rem);font-size:.75rem}
+.clock-cap{position:absolute;inset-inline-end:0;inset-block-start:calc(100% + .4rem);font-size:.8125rem}
 
 /* 3 خيوط بتتجمّع */
 .threads{position:absolute;inset:0;inline-size:100%;block-size:100%;pointer-events:none;z-index:0}

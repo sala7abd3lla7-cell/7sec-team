@@ -13,8 +13,8 @@
 
 /* ---- مسار الصفحة ---- */
 .crumbs{display:flex;flex-wrap:wrap;gap:.5em;font-size:var(--fs-small);color:var(--c-text-2)}
-.crumbs a{color:var(--c-text-2)}.crumbs a:hover{color:var(--c-text)}
-.crumbs .sep{opacity:.5}
+.crumbs a{color:var(--c-text-2);display:inline-flex;align-items:center;min-block-size:44px}.crumbs a:hover{color:var(--c-text)}
+.crumbs .sep{opacity:.75;align-self:center}
 
 /* ---- هيرو الصفحات الداخلية: مقياس مختلف لكل صفحة ---- */
 .hero--sub{min-block-size:68svh}
@@ -56,7 +56,7 @@
 .list--n li::before{content:counter(n);inset-block-start:0;inline-size:auto;block-size:auto;background:none;font-family:var(--f-en);color:var(--c-accent)}
 .cta-note{font-size:var(--fs-small)}
 .scrub{font-size:var(--fs-lead);color:var(--c-text);line-height:1.7}
-.scrub .sw{opacity:.28;transition:opacity 210ms linear}.scrub .sw.on{opacity:1}
+.scrub .sw{opacity:.5;transition:opacity 210ms linear}.scrub .sw.on{opacity:1}
 @media (max-width:860px){.scrub .sw{opacity:1}}
 
 /* ---- صفوف الخدمات بإزاحات مختلفة ---- */
@@ -195,7 +195,7 @@
 :root:not([data-theme=light]){--c-text-2:#B4B7D6;--c-muted:#A9ACCB}
 /* أهداف اللمس والخطوط الصغيرة */
 .footer a,.crumbs a,.link{display:inline-flex;align-items:center;min-block-size:44px}
-.brand__sub{font-size:.75rem!important}
+.brand__sub{font-size:.8125rem!important}
 .clock-cap,.rail__n,.fld__e{font-size:.8125rem}
 /* بطاقة الخبير */
 .expert{display:grid;grid-template-columns:auto 1fr;gap:var(--s-3);align-items:center;padding:var(--s-4);border:1px solid var(--c-line-strong);max-inline-size:44rem;margin-block:var(--s-5)}
