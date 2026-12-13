@@ -44,7 +44,7 @@
   };
   if (pre && !reduce && !seen && !location.search.includes('nopre')) {
     const n = pre.querySelector('.pre__n'); let v = 7;
-    const tick = setInterval(() => { v--; if (n) n.textContent = v; if (v <= 0) { clearInterval(tick); start(); } }, 250);
+    const tick = setInterval(() => { v--; if (n) n.textContent = v; if (v <= 0) { clearInterval(tick); start(); } }, 110);
     pre.querySelector('.pre__skip')?.addEventListener('click', () => { clearInterval(tick); start(); });
   } else { pre?.remove(); requestAnimationFrame(start); }
 

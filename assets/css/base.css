@@ -57,7 +57,7 @@ p{text-wrap:pretty;max-inline-size:var(--measure)}
 .brand__logo{display:block;inline-size:clamp(8.5rem,7rem + 4vw,11.5rem);aspect-ratio:2171.7/354;background:var(--c-logo) center/contain no-repeat}
 .brand__sub{font-family:var(--f-en);font-size:.5625rem;font-weight:500;letter-spacing:.42em;text-transform:uppercase;color:var(--c-text-2);padding-inline-start:.1rem}
 .nav{display:flex;align-items:center;gap:var(--s-4);margin-inline-start:auto}
-.nav a:not(.btn){position:relative;min-block-size:44px;display:inline-flex;align-items:center;font-weight:500;font-size:.95rem;color:var(--c-text-2);transition:color var(--dur-fast)}
+.nav a:not(.btn){position:relative;min-block-size:44px;min-inline-size:44px;display:inline-flex;align-items:center;font-weight:500;font-size:.95rem;color:var(--c-text-2);transition:color var(--dur-fast)}
 .nav a:not(.btn)::after{content:"";position:absolute;inset-inline:0;inset-block-end:.55rem;block-size:2px;background:var(--c-accent);transform:scaleX(0);transform-origin:var(--origin,right);transition:transform var(--dur-fast) var(--ease-out)}
 [dir=ltr] .nav a{--origin:left}
 .nav a:not(.btn):hover,.nav a[aria-current=page]{color:var(--c-text)}
